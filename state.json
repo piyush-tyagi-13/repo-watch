@@ -1,33 +1,33 @@
 {
   "docs:https://developers.openai.com/codex/mcp.md": {
-    "hash": "12266629489c323c218c3b360db305144863b901b80b4e70b53924825ecc56e4"
+    "hash": "8918fb9114e058199a1b0371502a10a5e7ac99930a1be4f3df492650bd7d6125"
   },
   "docs:https://developers.openai.com/codex/plugins.md": {
-    "hash": "56b24c7534751ea9639f456836472d45849f480af54125256e1d2ebde7dcc64e"
+    "hash": "a5aea45bcbc599f942c7f90a4a10e185ea5d0f88199359bc75ab6b01577e75f3"
   },
   "docs:https://developers.openai.com/codex/skills.md": {
-    "hash": "95b5ef4d0581d9eeeee342ef4718e77ed7574fe9c61ae28e1c2bffa4c6bdb411"
+    "hash": "a247524e95e060b8836d23d21269483ee088eeb1d20284ba871e55885daaf5d3"
   },
   "docs:https://docs.claude.com/en/docs/claude-code/plugin-marketplaces.md": {
-    "hash": "8ff75a21144eb153f1ee0f157c3679c177fcb846c74b54bd70793a23b2239885"
+    "hash": "3d67746a706ba89be791bb5badc7cbd4c33b09dbde285a19d676c724522b1eec"
   },
   "docs:https://docs.claude.com/en/docs/claude-code/plugins-reference.md": {
-    "hash": "7b23d4eec809e10dc23a7c57eab48982a539a48fa5fd5b4fa8d83480cebf52df"
+    "hash": "35c2c5c58c78680d908c7d6fcded41bebb92e51e171de5317a3409309ffe8450"
   },
   "docs:https://docs.claude.com/en/docs/claude-code/plugins.md": {
-    "hash": "36825b056a315733a83b41da39b12c331cfe23f2f0bcd91ed1457ec5b0f8f9b1"
+    "hash": "859ebc14522424a04b1300f0480d6c8f20195188f143793369dca178e2498452"
   },
   "docs:https://docs.claude.com/en/docs/claude-code/skills.md": {
-    "hash": "365178ccb761a8dd93ef2b23b5299ac8c3def88430895d74a1fd01423317ccd8"
+    "hash": "f05cb0d696cbca04f537cc3c424e04805b6429239f6229745e2b0ad365493743"
   },
-  "last_report": "2026-12-07",
+  "last_report": "2026-12-14",
   "releases:anthropics/claude-code": {
-    "tag": "v2.1.337"
+    "tag": "v2.1.346"
   },
   "releases:github/spec-kit": {
-    "tag": "v1.4.8"
+    "tag": "v1.5.0"
   },
   "releases:openai/codex": {
-    "tag": "rust-v0.174.0"
+    "tag": "rust-v0.177.4"
   }
 }
