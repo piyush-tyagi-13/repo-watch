@@ -6,28 +6,28 @@
     "hash": "a5aea45bcbc599f942c7f90a4a10e185ea5d0f88199359bc75ab6b01577e75f3"
   },
   "docs:https://developers.openai.com/codex/skills.md": {
-    "hash": "a247524e95e060b8836d23d21269483ee088eeb1d20284ba871e55885daaf5d3"
+    "hash": "b36d017d3951cd90e694ca4ad9a35b043d235f1eb3d38416abf5a63a6f756c92"
   },
   "docs:https://docs.claude.com/en/docs/claude-code/plugin-marketplaces.md": {
     "hash": "3d67746a706ba89be791bb5badc7cbd4c33b09dbde285a19d676c724522b1eec"
   },
   "docs:https://docs.claude.com/en/docs/claude-code/plugins-reference.md": {
-    "hash": "35c2c5c58c78680d908c7d6fcded41bebb92e51e171de5317a3409309ffe8450"
+    "hash": "845982678a9b6006d2699faa1d7fe5ac56407e16bfa27d23c603a7bbff5a2f66"
   },
   "docs:https://docs.claude.com/en/docs/claude-code/plugins.md": {
-    "hash": "859ebc14522424a04b1300f0480d6c8f20195188f143793369dca178e2498452"
+    "hash": "d402b146fa5ff6c80572e9ab6272dca58ea60b18f8e870b4ec0dcfc4a7d423e3"
   },
   "docs:https://docs.claude.com/en/docs/claude-code/skills.md": {
-    "hash": "f05cb0d696cbca04f537cc3c424e04805b6429239f6229745e2b0ad365493743"
+    "hash": "7af61d2cbe42bc42b314426ddf04cb15d352b84cf4274bcb536673d3173e642c"
   },
-  "last_report": "2026-12-14",
+  "last_report": "2026-12-21",
   "releases:anthropics/claude-code": {
-    "tag": "v2.1.346"
+    "tag": "v2.1.353"
   },
   "releases:github/spec-kit": {
-    "tag": "v1.5.0"
+    "tag": "v1.5.1"
   },
   "releases:openai/codex": {
-    "tag": "rust-v0.177.4"
+    "tag": "rust-v0.179.0"
   }
 }
